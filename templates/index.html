@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ScreenshotShield | Privacy Protection</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <span class="logo-icon">🛡️</span>
+        ScreenshotShield
+      </div>
+
+      <div class="nav-label">AI Privacy Protection</div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="tag">YOUR PRIVACY, OUR PRIORITY</span>
+
+        <h1>
+          Share Screenshots.<br />
+          <span>Not Your Secrets.</span>
+        </h1>
+
+        <p>
+          Detect sensitive information in your screenshots and protect your
+          personal data before sharing.
+        </p>
+      </section>
+
+      <section class="upload-card">
+        <div class="upload-icon">📷</div>
+
+        <h2>Upload Your Screenshot</h2>
+
+        <p>Select an image to begin your privacy check.</p>
+
+        <label for="imageInput" class="upload-button">
+          Choose Screenshot
+        </label>
+
+        <input type="file" id="imageInput" accept=".png,.jpg,.jpeg" hidden />
+
+        <p class="file-info">Supported formats: PNG, JPG, JPEG</p>
+
+        <div id="previewContainer" class="preview-container">
+          <img id="imagePreview" alt="Selected screenshot preview" />
+          <p id="fileName"></p>
+        </div>
+      </section>
+
+      <!-- SCAN SUMMARY DASHBOARD -->
+      <section id="scanSummary" class="scan-summary" hidden>
+        <h2>Privacy Scan Summary</h2>
+
+        <p class="summary-subtitle">
+          Overview of sensitive information detected in your screenshot.
+        </p>
+
+        <div class="summary-grid">
+          <div class="summary-card total-card">
+            <span class="summary-icon">🔍</span>
+            <h3 id="totalCount">0</h3>
+            <p>Total Detected</p>
+          </div>
+
+          <div class="summary-card high-card">
+            <span class="summary-icon">🚨</span>
+            <h3 id="highCount">0</h3>
+            <p>High Risk</p>
+          </div>
+
+          <div class="summary-card medium-card">
+            <span class="summary-icon">⚠️</span>
+            <h3 id="mediumCount">0</h3>
+            <p>Medium Risk</p>
+          </div>
+
+          <div class="summary-card low-card">
+            <span class="summary-icon">✅</span>
+            <h3 id="lowCount">0</h3>
+            <p>Low Risk</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature-card">
+          <span>🔍</span>
+          <h3>Smart Detection</h3>
+          <p>Identify potentially sensitive information.</p>
+        </div>
+
+        <div class="feature-card">
+          <span>🧠</span>
+          <h3>AI Analysis</h3>
+          <p>Analyse privacy risks intelligently.</p>
+        </div>
+
+        <div class="feature-card">
+          <span>🔒</span>
+          <h3>Safe Redaction</h3>
+          <p>Protect private information before sharing.</p>
+        </div>
+      </section>
+
+      <footer>ScreenshotShield © 2026 | Built with AI and Python</footer>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>

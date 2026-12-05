@@ -1,0 +1,7 @@
+flask
+pillow
+opencv-python
+pytesseract
+scikit-learn
+pandas
+numpy

@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+uploads/
+protected_test*.png
+test.png
+test.txt
+test_case_2.txt

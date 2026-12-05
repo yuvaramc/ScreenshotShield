@@ -1,0 +1,171 @@
+text,label
+Email Address: ananya@gmail.com,EMAIL
+Contact me at user123@yahoo.com,EMAIL
+Support email: help@company.in,EMAIL
+Phone Number: 9876543210,PHONE
+Mobile: 9123456780,PHONE
+Contact number: 8765432109,PHONE
+PAN Number: ABCDE1234F,PAN
+PAN: PQRSX5678K,PAN
+Aadhaar Number: 1234 5678 9012,AADHAAR
+UID: 4321 8765 1098,AADHAAR
+UPI ID: user@okaxis,UPI
+Payment address: person@ybl,UPI
+Transaction ID: TXN2026120456789,TRANSACTION
+Payment reference: TXN123456789,TRANSACTION
+Account Number: 123456789012,ACCOUNT
+Bank account no: 987654321012,ACCOUNT
+"Hello, how are you?",SAFE
+Meeting scheduled for tomorrow,SAFE
+Welcome to ScreenshotShield,SAFE
+Project presentation is ready,SAFE
+Thank you for your support,SAFE
+Your order has been delivered,SAFE
+Please check the attached document,SAFE
+Have a wonderful day,SAFE
+Email: user01@example.com,EMAIL
+Contact: user02@example.org,EMAIL
+Support: user03@example.net,EMAIL
+Send details to account04@example.com,EMAIL
+Mobile number: 9988776655,PHONE
+Contact number: 9090909090,PHONE
+Phone: 9123456789,PHONE
+Mobile: 7894561230,PHONE
+PAN: LMNOP1234Q,PAN
+PAN Number: ZYXWV9876K,PAN
+Aadhaar: 5678 1234 9012,AADHAAR
+UID Number: 9876 5432 1098,AADHAAR
+UPI ID: user01@okhdfcbank,UPI
+Payment address: user02@paytm,UPI
+Transaction ID: TXN987654321,TRANSACTION
+Reference Number: TXN202612051234,TRANSACTION
+Account Number: 456789012345,ACCOUNT
+Bank account: 567890123456,ACCOUNT
+A/C Number: 678901234567,ACCOUNT
+Account No: 789012345678,ACCOUNT
+Bank A/C: 890123456789,ACCOUNT
+Account details: 901234567890,ACCOUNT
+System is running normally,SAFE
+No sensitive information found,SAFE
+Application launched successfully,SAFE
+File uploaded successfully,SAFE
+Your session has expired,SAFE
+Please try again later,SAFE
+Email address: user04@example.com,EMAIL
+Contact email: user05@example.org,EMAIL
+Mail ID: user06@example.net,EMAIL
+Support address: user07@example.com,EMAIL
+Notification email: user08@example.org,EMAIL
+Reply to: user09@example.net,EMAIL
+Email ID: user10@example.com,EMAIL
+Send message to user11@example.org,EMAIL
+Registered email: user12@example.net,EMAIL
+Alternate email: user13@example.com,EMAIL
+Mobile: 9000011111,PHONE
+Phone number: 9000022222,PHONE
+Contact: 9000033333,PHONE
+Call: 9000044444,PHONE
+Mobile contact: 9000055555,PHONE
+Telephone: 9000066666,PHONE
+Alternate number: 9000077777,PHONE
+PAN: ABCDE6789F,PAN
+PAN Number: FGHIJ1234K,PAN
+PAN Card: KLMNO5678P,PAN
+Tax ID: PQRST9012U,PAN
+PAN Reference: UVWXY3456Z,PAN
+PAN Details: BCDEF7890G,PAN
+PAN Identifier: GHIJK2345L,PAN
+Tax Identification: LMNOP6789Q,PAN
+PAN Record: QRSTU1234V,PAN
+PAN Verification: WXYZA5678B,PAN
+Aadhaar Number: 1111 2222 3333,AADHAAR
+UID: 2222 3333 4444,AADHAAR
+Aadhaar ID: 3333 4444 5555,AADHAAR
+UID Number: 4444 5555 6666,AADHAAR
+Aadhaar Details: 5555 6666 7777,AADHAAR
+Identity Number: 6666 7777 8888,AADHAAR
+Aadhaar Reference: 7777 8888 9999,AADHAAR
+UID Reference: 8888 9999 0000,AADHAAR
+ID Number: 9999 0000 1111,AADHAAR
+Aadhaar Record: 0000 1111 2222,AADHAAR
+UPI ID: demo01@okaxis,UPI
+Payment ID: demo02@ybl,UPI
+UPI Address: demo03@paytm,UPI
+Payee ID: demo04@oksbi,UPI
+VPA: demo05@okhdfcbank,UPI
+Payment Address: demo06@ibl,UPI
+UPI Handle: demo07@axl,UPI
+Virtual Payment Address: demo08@upi,UPI
+Pay using demo09@okicici,UPI
+UPI Reference: demo10@okaxis,UPI
+Transaction ID: TXN111222333,TRANSACTION
+Payment Reference: TXN444555666,TRANSACTION
+Transaction Number: TXN777888999,TRANSACTION
+Reference ID: TXN123123123,TRANSACTION
+Payment Transaction: TXN456456456,TRANSACTION
+Transfer Reference: TXN789789789,TRANSACTION
+Transaction Ref: TXN234567890,TRANSACTION
+Payment ID: TXN345678901,TRANSACTION
+Order Transaction: TXN567890123,TRANSACTION
+Bank Reference: TXN678901234,TRANSACTION
+Account Number: 112233445566,ACCOUNT
+Bank Account: 223344556677,ACCOUNT
+A/C Number: 334455667788,ACCOUNT
+Account No: 445566778899,ACCOUNT
+Bank A/C Number: 556677889900,ACCOUNT
+Account Details: 667788990011,ACCOUNT
+Account Reference: 778899001122,ACCOUNT
+Bank Account No: 889900112233,ACCOUNT
+Account ID: 990011223344,ACCOUNT
+Account Information: 101010101010,ACCOUNT
+Normal application operation,SAFE
+Database connection established,SAFE
+Welcome to the dashboard,SAFE
+Your file is ready,SAFE
+Processing completed successfully,SAFE
+Please review the project report,SAFE
+Email: user14@example.org,EMAIL
+Registered address: user15@example.net,EMAIL
+Contact mail: user16@example.com,EMAIL
+Mobile: 9000088888,PHONE
+Telephone number: 9000099999,PHONE
+Contact: 9000012345,PHONE
+Phone number: 9000023456,PHONE
+Mobile contact: 9000034567,PHONE
+Alternate phone: 9000045678,PHONE
+PAN: CDEFG1234H,PAN
+PAN Number: DEFGH2345J,PAN
+PAN Card: EFGHJ3456K,PAN
+Tax ID: FGHJK4567L,PAN
+PAN Reference: GHJKL5678M,PAN
+PAN Record: HJKLM6789N,PAN
+Aadhaar: 1234 0000 5678,AADHAAR
+UID Number: 2345 1111 6789,AADHAAR
+Aadhaar ID: 3456 2222 7890,AADHAAR
+Identity Number: 4567 3333 8901,AADHAAR
+UID Reference: 5678 4444 9012,AADHAAR
+Aadhaar Record: 6789 5555 0123,AADHAAR
+UPI ID: demo11@okaxis,UPI
+VPA: demo12@ybl,UPI
+Payment Address: demo13@paytm,UPI
+UPI Handle: demo14@oksbi,UPI
+Virtual Address: demo15@ibl,UPI
+Pay using demo16@axl,UPI
+Transaction ID: TXN111333555,TRANSACTION
+Payment Reference: TXN222444666,TRANSACTION
+Transfer ID: TXN333555777,TRANSACTION
+Transaction Ref: TXN444666888,TRANSACTION
+Bank Reference: TXN555777999,TRANSACTION
+Payment Transaction: TXN666888000,TRANSACTION
+Account Number: 121212121212,ACCOUNT
+Bank Account: 232323232323,ACCOUNT
+"Payment ID: demo21@ybl",UPI
+"Payee ID: demo22@oksbi",UPI
+"Payment ID: demo23@okaxis",UPI
+"Payee ID: demo24@paytm",UPI
+"Payment address: demo25@ybl",UPI
+"Payee address: demo26@oksbi",UPI
+"Payment handle: demo27@okicici",UPI
+"UPI payment ID: demo28@ibl",UPI
+"Payee UPI: demo29@axl",UPI
+"Virtual payment ID: demo30@upi",UPI

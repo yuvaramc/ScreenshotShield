@@ -1,0 +1,56 @@
+
+text,label
+"Email: user17@example.com",EMAIL
+"Contact email: hello@yahoo.com",EMAIL
+"Send details to user123@company.in",EMAIL
+"Email address: support@service.org",EMAIL
+"Reach me at test.user@outlook.com",EMAIL
+"Personal email ID: demo.person@gmail.com",EMAIL
+"Mobile: 9876543210",PHONE
+"Call me on 9123456780",PHONE
+"Contact number: 8765432109",PHONE
+"Phone no: 9988776655",PHONE
+"Reach customer at 7890123456",PHONE
+"Alternate mobile: 6789012345",PHONE
+"PAN: ABCDE1234F",PAN
+"PAN Number: PQRSX5678K",PAN
+"Tax ID ABCDE9876L",PAN
+"PAN details: LMNOP1234Q",PAN
+"Customer PAN: QWERT5678Y",PAN
+"PAN identifier: ASDFG4321H",PAN
+"Aadhaar: 1234 5678 9012",AADHAAR
+"UID number: 4321 8765 1098",AADHAAR
+"Aadhaar number: 2345-6789-0123",AADHAAR
+"UID: 5678 1234 9012",AADHAAR
+"Aadhaar ID 3456 7890 1234",AADHAAR
+"UIDAI number: 6789 0123 4567",AADHAAR
+"UPI ID: demo17@okaxis",UPI
+"Payment address: user@ybl",UPI
+"UPI handle: demo@oksbi",UPI
+"Pay using: sample@upi",UPI
+"VPA: person@paytm",UPI
+"Transfer to: shop@okicici",UPI
+"Transaction ID: TXN123456789",TRANSACTION
+"Payment reference: TXN2026120456789",TRANSACTION
+"Transaction reference: TXN987654321",TRANSACTION
+"Payment ID: TXNABC123456",TRANSACTION
+"Order transaction: TXN456789123",TRANSACTION
+"Reference number: TXN202600123",TRANSACTION
+"Account Number: 123456789012",ACCOUNT
+"Bank account no: 987654321012",ACCOUNT
+"Account number: 456789012345",ACCOUNT
+"Acct no: 112233445566",ACCOUNT
+"Bank a/c: 998877665544",ACCOUNT
+"Account details: 123456789123",ACCOUNT
+"Good morning everyone",SAFE
+"Welcome to our application",SAFE
+"Project review is tomorrow",SAFE
+"Please check the meeting schedule",SAFE
+"Your application was submitted",SAFE
+"Thank you for your cooperation",SAFE
+"Today's weather is pleasant",SAFE
+"Software development is interesting",SAFE
+"Please upload your assignment",SAFE
+"Have a great day",SAFE
+"Your presentation looks good",SAFE
+"The meeting starts at ten",SAFE
